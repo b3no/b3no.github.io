@@ -7,14 +7,15 @@ iOS Dev Manager and Mobile Engineering Lead. Living in Burlington, working in To
 ## Stuff I like
 
 - [Slow Boring](https://www.slowboring.com/) (and most stuff by Matt Yglesias)
+- [Joseph Heath's Writing](https://josephheath.substack.com)
+- [John Vervaeke](https://johnvervaeke.com/series/awakening-from-the-meaning-crisis/)
+- [Cartoons Hate Her!](https://www.cartoonshateher.com/)
 - [Who are Nerds](https://popula.com/2019/04/04/what-are-nerds/)
 - [Star Trek: The Next Generation In 40 Hours](https://medium.com/maxistentialism-blog/star-trek-the-next-generation-in-40-hours-c4a6762cbd3)
-- [Thriftbooks](https://www.thriftbooks.com/)
 - [George Tooker Art](https://www.wikiart.org/en/george-tooker)
 - [Scott Pilgrim](https://scottpilgrim.fandom.com/wiki/Scott_Pilgrim)
 - [Stratechery](https://stratechery.com/)
 - [ContraPoints](https://www.youtube.com/user/contrapoints)
-- [Hbomberguy](https://www.youtube.com/c/hbomberguy)
 - [JPL Visions of the Future](https://www.jpl.nasa.gov/galleries/visions-of-the-future)
 - [Detour Coffee Roasters](https://detourcoffee.com/pages/contact-us)
 - [Hacker News](https://news.ycombinator.com)
@@ -25,6 +26,8 @@ iOS Dev Manager and Mobile Engineering Lead. Living in Burlington, working in To
 - [RM Transit Videos](https://www.youtube.com/@RMTransit)
 - Canadian NHL Teams that go deep into the playoffs
 - [Funny Craigslist Ads](https://www.craigslist.org/about/best/hou/6565526716.html)
+- [Last Supper Books](https://www.lastsupperbooks.ca/)
+- [A Different Drummer Books](https://www.differentdrummerbooks.ca/)
 - Trusting strangers on Reddit
 
 ## Podcasts I like
@@ -33,17 +36,17 @@ iOS Dev Manager and Mobile Engineering Lead. Living in Burlington, working in To
 - [Roderick on the Line](http://www.merlinmann.com/roderick/)
 - [Accidental Tech Podcast](https://atp.fm)
 - [CBC At Issue](https://www.cbc.ca/listen/cbc-podcasts/170-cbc-news-at-issue)
-- [The Herle Burly](https://www.theherleburly.com/)
+- [Curse of Politics](https://www.theherleburly.com/)
 - [The Bruenigs](https://podcasts.apple.com/ca/podcast/the-bruenigs/id1393726435)
-- [Slate Culture Gabfest](https://slate.com/podcasts/culture-gabfest) (a bunch of Slate shows really, but mainly the old ones that are ongoing, not the new ones)
+- [Slate Culture Gabfest](https://slate.com/podcasts/culture-gabfest) (RIP, but maybe now back with Conversation Piece!)
 - [The Ezra Klein Show](https://www.nytimes.com/column/ezra-klein-podcast)
 - [Do By Friday](https://dobyfriday.com/)
-- The Argument back when it had Ross Douthat and Michelle Goldberg
-- The Weeds before everyone left
+- [The Argument](https://www.theargumentmag.com/s/the-argument-podcast)
 - [Know Your Enemy](https://en.wikipedia.org/wiki/Know_Your_Enemy_(podcast))
 - [Sharp Tech Podcast](https://sharptech.fm/)
 - [ONPoli](https://www.tvo.org/podcasts/onpoli-a-tvo-podcast)
-- [The Hub](http://thehub.ca)
+- The Weeds before everyone left
+
 
 ## Software I like
 - [1Password](https://agilebits.com)
@@ -59,3 +62,4 @@ iOS Dev Manager and Mobile Engineering Lead. Living in Burlington, working in To
 - The Nuzzel App before it went away
 - [Frinkiac](https://frinkiac.com)
 - [CleanShot](https://cleanshot.com)
+- Claude
